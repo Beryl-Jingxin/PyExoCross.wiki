@@ -1,6 +1,6 @@
 `LTE/Non-LTE`: Choose `LTE` or `Non-LTE`. \
 If you choose `LTE`, please ignore `# Calculate non-LTE #` section. \
-If you choose `Non-LTE`, more details can be found from [**Non-LTE**](`https://pyexocross.readthedocs.io/en/latest/nonlte.html`).
+If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non-LTE).
 
 `Temperature`: Please provide temperature in unit K.
 
@@ -11,9 +11,7 @@ If you choose `Non-LTE`, more details can be found from [**Non-LTE**](`https://p
 The LTE intensity equation is:
 
 $$
-    I(f \gets i) = \frac{g'{A}_{fi}}{8 \pi c \tilde{v}^2_{fi}} 
-    \frac{e^{-c_2 \tilde{E}'' / T} (1 - e^{-c_2 \tilde{v}_{fi} 
-    / T })}{Q(T)}.
+    I(f \gets i) = \frac{g'{A}_{fi}}{8 \pi c \tilde{v}^2_{fi}} \frac{e^{-c_2 \tilde{E}'' / T} (1 - e^{-c_2 \tilde{v}_{fi} / T })}{Q(T)}.
 $$
 
 The LTE emissivity equation is:
@@ -24,7 +22,7 @@ $$
 
 ## Filters
 
-`UncFilter(Y/N)`, `Threshold(Y/N)`, and `QNsFilter(Y/N)` are filters, please see [**Filters**](`https://pyexocross.readthedocs.io/en/latest/filters.html`).
+`UncFilter(Y/N)`, `Threshold(Y/N)`, and `QNsFilter(Y/N)` are filters, please see [**Filters**](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Filters).
 
 ## Plot stick spectra
 
