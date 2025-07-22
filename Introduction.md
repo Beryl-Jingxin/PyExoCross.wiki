@@ -1,5 +1,3 @@
-# Introduction
-
 *PyExoCross* ***GitHub*** : [https://github.com/ExoMol/PyExoCross](https://github.com/ExoMol/PyExoCross)
 
 *PyExoCross* ***Manual*** : [https://pyexocross.readthedocs.io](https://pyexocross.readthedocs.io)
