@@ -1,6 +1,6 @@
 `LTE/Non-LTE`: Choose `LTE` or `Non-LTE`. \
 If you choose `LTE`, please ignore `# Calculate non-LTE #` section. \
-If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non-LTE).
+If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non%E2%80%90LTE).
 
 `Temperature`: Please provide temperature in unit K.
 
