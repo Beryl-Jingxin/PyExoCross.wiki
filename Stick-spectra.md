@@ -11,7 +11,7 @@ If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://gi
 The LTE intensity equation is:
 
 $$
-    I(f \gets i) = \frac{g'{A}_{fi}}{8 \pi c \tilde{v}^2_{fi}} \frac{e^{-c_2 \tilde{E}'' / T} (1 - e^{-c_2 \tilde{v}_{fi} / T })}{Q(T)}.
+    I (f \gets i) = \frac{g' {A}_{fi}}{8 \pi c \tilde{v}^2 _{fi}} \frac{e^{-c_2 \tilde{E}'' / T} (1 - e^{-c_2 \tilde{v} _{fi} / T})}{Q(T)}
 $$
 
 The LTE emissivity equation is:
