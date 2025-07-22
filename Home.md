@@ -2,7 +2,7 @@
 
 ## Contents
 
-- [Introduction](Introduction.md)
+- [Introduction](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Introduction)
 - [How to Cite](cite.md)
 - [Command Line Usage](command.md)
 - [Requirements](requirements.md)
