@@ -19,30 +19,30 @@
 The state energy is the sum of the rotational and vibrational state energy:
 
 $$
-    \tilde{E}^{\textrm{tot}} = \tilde{E}^{\textrm{vib}}_{\textrm{QN}_{\textrm{vib}}} + \tilde{E}^{\textrm{rot}}_{\textrm{QN}_{\textrm{rot}}}.
+    \tilde{E}^{\textrm{tot}} = \tilde{E}^{\textrm{vib}} _{\textrm{QN} _{\textrm{vib}}} + \tilde{E}^{\textrm{rot}} _{\textrm{QN} _{\textrm{rot}}}.
 $$
 
 
 The non-LTE partition function equation is:
 
 $$
-    Q(T) = \sum_n g_n^{\textrm{tot}} e^{-c_2\tilde{E}^{\textrm{vib}}_{\textrm{QN}_{\textrm{vib}}}/T_{\textrm{vib}}} 
-    e^{-c_2\tilde{E}^{\textrm{rot}}_{\textrm{QN}_{\textrm{rot}}}/T_{\textrm{rot}}}
+    Q(T) = \sum_n g_n^{\textrm{tot}} e^{-c_2\tilde{E}^{\textrm{vib}} _{\textrm{QN} _{\textrm{vib}}}/T _{\textrm{vib}}} 
+    e^{-c_2 \tilde{E}^{\textrm{rot}} _{\textrm{QN} _{\textrm{rot}}} / T _{\textrm{rot}}}
 $$
 
 
 The intensity equation is:
 
 $$
-    I(f \gets i) = \frac{g'{A}_{fi}}{8 \pi c \tilde{v}^2_{fi}} 
-    \frac{e^{-c_2 \tilde{E}_{\textrm{rot}}'' / T_{\textrm{rot}}} e^{-c_2 \tilde{E}_{\textrm{vib}}'' / T_{\textrm{vib}}} (1 - e^{-c_2 \tilde{v}_{fi} / T_{\textrm{vib}} })}{Q(T)}
+    I(f \gets i) = \frac{g' {A}_{fi}}{8 \pi c \tilde{v}^2 _{fi}} 
+    \frac{e^{-c_2 \tilde{E} _{\textrm{rot}}'' / T _{\textrm{rot}}} e^{-c_2 \tilde{E} _{\textrm{vib}}'' / T _{\textrm{vib}}} (1 - e^{-c_2 \tilde{v} _{fi} / T _{\textrm{vib}} })}{Q(T)}
 $$
 
 The emissivity equation is:
 
 $$
-    \varepsilon (i \gets f) = \frac{g'{A}_{fi}hc}{4 \pi} 
-    \frac{e^{-c_2 \tilde{E}_{\textrm{rot}}' / T_{\textrm{rot}}} e^{-c_2 \tilde{E}_{\textrm{vib}}' / T_{\textrm{vib}}}}{Q(T)}
+    \varepsilon (i \gets f) = \frac{g' {A}_{fi} hc}{4 \pi} 
+    \frac{e^{-c_2 \tilde{E} _{\textrm{rot}}' / T _{\textrm{rot}}} e^{-c_2 \tilde{E} _{\textrm{vib}}' / T _{\textrm{vib}}}}{Q(T)}
 $$
 
 *Example*
