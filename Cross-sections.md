@@ -1,6 +1,6 @@
 `LTE/Non-LTE`: Choose `LTE` or `Non-LTE`. \
 If you choose `LTE`, please ignore `# Calculate non-LTE #` section. \
-If you choose `Non-LTE`, more details can be found from [**Non-LTE**](`https://pyexocross.readthedocs.io/en/latest/nonlte.html`).
+If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non-LTE).
 
 `Temperature`: Please provide temperature in unit K.
 
@@ -20,7 +20,7 @@ If you choose `Non-LTE`, more details can be found from [**Non-LTE**](`https://p
 
 `PlotCrossSection(Y/N)`: If you want a figure of corss sections, please set `Y`, otherwise, please write `N`.
 
-`Y-axisLimitXsec`: If you want set the lower limit of y-axis for plotting, please write after `Y-axisLimitXsec`, otherwise, the default lower limit y-axis is 1e-30 ($=10^{-30}$).
+`Y-axisLimitXsec`: If you want set the lower limit of y-axis for plotting, please write after `Y-axisLimitXsec`, otherwise, the default lower limit y-axis is 1e-30 ($=10^{-30}$) in unit $\textrm{cm}^2/\textrm{molecule}$.
 
 *Example*
 
@@ -52,7 +52,7 @@ Y-axisLimitXsec                         1e-40                     # Default valu
 
 ## Filters
 
-``UncFilter(Y/N)``, ``Threshold(Y/N)``, and ``QNsFilter(Y/N)`` are filters, please see [**Filters**](`https://pyexocross.readthedocs.io/en/latest/filters.html`).
+``UncFilter(Y/N)``, ``Threshold(Y/N)``, and ``QNsFilter(Y/N)`` are filters, please see [**Filters**](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Filters).
 
 ## Broadeners
 
