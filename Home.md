@@ -2,7 +2,7 @@
 
 ## Contents
 
-- [Introduction](intro.md)
+- [Introduction](Introduction.md)
 - [How to Cite](cite.md)
 - [Command Line Usage](command.md)
 - [Requirements](requirements.md)
