@@ -2,6 +2,7 @@
 
 ## Contents
 
+- [Home](https://github.com/Beryl-Jingxin/PyExoCross/wiki)
 - [Introduction](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Introduction)
 - [Citation 💚](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Citation-💚)
 - [Getting PyExoCross](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Getting-PyExoCross)
