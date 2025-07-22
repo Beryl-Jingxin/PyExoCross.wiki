@@ -16,7 +16,7 @@
 - [Oscillator Strengths](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Oscillator-Strengths)
 - [Stick Spectra](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Stick-Spectra)
 - [Cross Sections](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Cross-Sections)
-- [Non-LTE](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non-LTE)
+- [Non-LTE](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non%E2%80%90LTE)
 - [Filters](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Filters)
 - [Report](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Report)
 - [License](https://github.com/Beryl-Jingxin/PyExoCross/wiki/MIT-License)
