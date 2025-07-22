@@ -18,5 +18,5 @@
 - [Cross Sections](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Cross-Sections)
 - [Non-LTE](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non%E2%80%90LTE)
 - [Filters](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Filters)
-- [Report](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Report)
+- [Error Report](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Error-Report)
 - [License](https://github.com/Beryl-Jingxin/PyExoCross/wiki/MIT-License)
