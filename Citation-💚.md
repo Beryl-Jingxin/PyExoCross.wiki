@@ -1,4 +1,4 @@
-## <font color=Green>**Please cite PyExoCross paper &#x1F49A;**</font> 
+## <font color=Green>**Please cite PyExoCross paper**</font> 
 
 PyExoCross ***published paper*** : [https://doi.org/10.1093/rasti/rzae016](https://doi.org/10.1093/rasti/rzae016)
 
