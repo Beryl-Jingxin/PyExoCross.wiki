@@ -40,8 +40,8 @@ $$
 
 *Example*
 
-Save wavenumber in unit of cm⁻¹ in the file and 
-plot logarithm stick spectra in unit of cm/molecule and wavenumber in unit of cm⁻¹.
+Save wavenumber in unit of cm⁻¹ in the file. \
+Plot logarithm stick spectra in unit of cm/molecule and wavenumber in unit of cm⁻¹.
 
 ```bash
 # Calculate stick spectra or cross sections #
@@ -63,8 +63,8 @@ PlotStickSpectraWnWl                    wn         cm-1           # Wavenumber (
 Y-axisLimitStickSpectra                 1e-30                     # Default value is 1e-30 cm/molecule
 ```
 
-Save wavenumber in unit of cm⁻¹ in the file and 
-plot logarithm stick spectra in unit of cm/molecule and wavelength in unit of nm.
+Save wavenumber in unit of cm⁻¹ in the file. \
+Plot logarithm stick spectra in unit of cm/molecule and wavelength in unit of nm.
 
 ```bash
 # Calculate stick spectra or cross sections #
@@ -86,8 +86,8 @@ PlotStickSpectraWnWl                    wl         nm             # Wavenumber (
 Y-axisLimitStickSpectra                 1e-30                     # Default value is 1e-30 cm/molecule
 ```
 
-Save wavenumber in unit of μm in the file and 
-plot linear stick spectra in unit of cm/molecule and wavelength in unit of nm.
+Save wavenumber in unit of μm in the file. \
+Plot linear stick spectra in unit of cm/molecule and wavelength in unit of nm.
 
 ```bash
 # Calculate stick spectra or cross sections #
