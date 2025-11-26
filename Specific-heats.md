@@ -48,7 +48,6 @@ SavePath                                /home/jingxin/data/pyexocross/
 LogFilePath                             /home/jingxin/data/pyexocross/log/CO2_ExoMol_cp.log
 
 
-
 # Functions #
 Conversion                              0
 PartitionFunctions                      0
