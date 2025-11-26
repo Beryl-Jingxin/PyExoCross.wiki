@@ -45,6 +45,8 @@ MolIsoID                                21
 # File path #
 ReadPath                                /mnt/data/exomol/exomol3_data/
 SavePath                                /home/jingxin/data/pyexocross/
+LogFilePath                             /home/jingxin/data/pyexocross/log/CO2_ExoMol_cp.log
+
 
 
 # Functions #
