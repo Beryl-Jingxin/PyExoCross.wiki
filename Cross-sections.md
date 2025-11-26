@@ -220,6 +220,7 @@ MolIsoID                                11
 # File path #
 ReadPath                                /mnt/data/exomol/exomol3_data/
 SavePath                                /home/jingxin/data/pyexocross/
+LogFilePath                             /home/jingxin/data/pyexocross/log/H2O_ExoMol_xsec.log
 
 
 # Functions #
@@ -284,6 +285,7 @@ MolIsoID                                81
 # File path #
 ReadPath                                /mnt/data/exomol/exomol3_data/
 SavePath                                /home/jingxin/data/pyexocross/
+LogFilePath                             /home/jingxin/data/pyexocross/log/NO_HITRAN_xsec_T2000_wl150-1000.log
 
 
 # Functions #
@@ -348,6 +350,7 @@ MolIsoID                                81
 # File path #
 ReadPath                                /home/jingxin/data/HITRAN/NO.par
 SavePath                                /home/jingxin/data/pyexocross/
+LogFilePath                             /home/jingxin/data/pyexocross/log/NO_HITRAN_xsec_T1000_wn1000-5000.log
 
 
 # Functions #
