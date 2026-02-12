@@ -44,6 +44,7 @@ If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://gi
 | [1, 10]          | &#x274C; |                                     |
 
 $N_T$ and $N_P$ can be different. The total number of result files should be:
+
 $$N_\textrm{Total} = N_T \times N_P$$
 
 ## Filters
