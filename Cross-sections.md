@@ -2,8 +2,6 @@
 If you choose `LTE`, please ignore `# Calculate non-LTE #` section. \
 If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://github.com/Beryl-Jingxin/PyExoCross/wiki/Non%E2%80%90LTE).
 
-`Temperature`: Please provide temperature in unit of K.
-
 `WnWlUnit`: Choose to provide the range of wavenumber `wn` in unit of `cm-1` (cm⁻¹), or wavelength in unit of `um` (μm) or `nm`.
 
 `Range`: Give two values as the minimum and maximum of the wavenumber range in unit of cm⁻¹ or wavelength range in unit of μm or nm. Please use the same unit as `WnWlUnit`. Don't use `,` or `;` between these two numbers, just leave blank here.
@@ -12,13 +10,40 @@ If you choose `Non-LTE`, more details can be found from [**Non-LTE**](https://gi
 
 `Abundance`: Write the custom abundance of isotopologue for ExoMol and ExoAtom databases. The program can obtain the abundance of HITRAN and HITEMP databases from their website directly. The default abundance value is `1`. Your abundance value here should be no more than 1.
 
-`Pressure`: Please provide pressure in unit bar.
-
 `Npoints/BinSize`: `Npoints` is the number of the points in grid. `BinSiza` is the interval size of the grid , use the same unit as `WnWlUnit`.
 
 `PredissocXsec(Y/N)`: If `PredissocXsec(Y/N)` is yes, predissociation lifetimes will be used or calculated when calculating cross sections with Voigt profile.
 
 `Cutoff(Y/N)`: If `Cutoff(Y/N)` is yes, you can provide wing cutoff here in unit of cm⁻¹.
+
+## Temperatures and pressures
+
+`Temperatures`: Please provide temperatures in unit of K. 
+
+| `Temperatures`     |          | T = ?                                  |
+| :----------------- | -------- | -------------------------------------- |
+| 296                | &#x2705; | 296 K                                  |
+| 300,1000,3000,8000 | &#x2705; | 300 K, 1000 K, 3000 K, 8000 K          |
+| 1000:5000:1000     | &#x2705; | 1000 K, 2000 K, 3000 K, 4000 K, 5000 K |
+| 300, 3000          | &#x274C; |                                        |
+| 1000: 3000: 500    | &#x274C; |                                        |
+| [300,3000]         | &#x274C; |                                        |
+| [300, 3000]        | &#x274C; |                                        |
+
+`Pressures`: Please provide pressures in unit bar.
+
+| `Pressures`      |          | P = ?                               |
+| :--------------- | -------- | ----------------------------------- |
+| 1                | &#x2705; | 1 bar                               |
+| 1.0              | &#x2705; | 1.0 bar                             |
+| 0.5,1.0,5.0,10.0 | &#x2705; | 0.5 bar, 1.0 bar, 5.0 bar, 10.0 bar |
+| 1:5:1            | &#x2705; | 1 bar, 2 bar, 3 bar, 4 bar, 5 bar   |
+| 1, 10            | &#x274C; |                                     |
+| 1: 5: 1          | &#x274C; |                                     |
+| [1,10]           | &#x274C; |                                     |
+| [1, 10]          | &#x274C; |                                     |
+
+$N_T$ and $N_P$ can be different. The total number of result files should be $N_\textrm{Total} = N_T \times N_P$.
 
 ## Filters
 
@@ -116,7 +141,7 @@ Plot logarithm cross sections in unit of cm²/molecule and wavenumber in unit of
 ```bash
 # Calculate stick spectra or cross sections #
 LTE/Non-LTE                             LTE                       # 'LTE' or 'Non-LTE'
-Temperature                             2000                      # Temperature in unit of K
+Temperatures                            2000,5000                 # Temperatures in unit of K
 WnWlUnit                                wn         cm-1           # Wavenumber (wn in unit of cm-1) or wavelength (wl in unit of um or nm)
 Range                                   0          30000          # Same unit as WnWlUnit
 Absorption/Emission                     Absorption                # 'Absorption' or 'Emission'
@@ -127,7 +152,7 @@ QNsFilter(Y/N)                          N          v[0,;1,;2,;3,;4,;,0;,1;,2;,3;
 
 
 # Calculate cross sections #
-Pressure                                1                         # Pressure in unit bar
+Pressures                               0.1,1,10                  # Pressures in unit bar
 Npoints/BinSize                         BinSize    0.1            # Same unit as WnWlUnit
 Broadeners                              Default    
 Ratios                                  1.0        
@@ -148,7 +173,7 @@ Plot logarithm cross sections in unit of cm²/molecule and wavelength in unit of
 ```bash
 # Calculate stick spectra or cross sections #
 LTE/Non-LTE                             LTE                       # 'LTE' or 'Non-LTE'
-Temperature                             2000                      # Temperature in unit of K
+Temperatures                            1000:3000:1000            # Temperatures in unit of K
 WnWlUnit                                wn         cm-1           # Wavenumber (wn in unit of cm-1) or wavelength (wl in unit of um or nm)
 Range                                   0          30000          # Same unit as WnWlUnit
 Absorption/Emission                     Absorption                # 'Absorption' or 'Emission'
@@ -159,7 +184,7 @@ QNsFilter(Y/N)                          N          v[0,;1,;2,;3,;4,;,0;,1;,2;,3;
 
 
 # Calculate cross sections #
-Pressure                                1                         # Pressure in unit bar
+Pressures                               1                         # Pressures in unit bar
 Npoints/BinSize                         Npoint     30001          # Same unit as WnWlUnit
 Broadeners                              Default    
 Ratios                                  1.0        
@@ -180,7 +205,7 @@ Plot linear cross sections in unit of cm²/molecule and wavelength in unit of nm
 ```bash
 # Calculate stick spectra or cross sections #
 LTE/Non-LTE                             LTE                       # 'LTE' or 'Non-LTE'
-Temperature                             2000                      # Temperature in unit of K
+Temperatures                            2000                      # Temperatures in unit of K
 WnWlUnit                                wl         um             # Wavenumber (wn in unit of cm-1) or wavelength (wl in unit of um or nm)
 Range                                   6          10             # Same unit as WnWlUnit
 Absorption/Emission                     Absorption                # 'Absorption' or 'Emission'
@@ -191,7 +216,7 @@ QNsFilter(Y/N)                          N
 
 
 # Calculate cross sections #
-Pressure                                1                         # Pressure in unit bar
+Pressures                               1                         # Pressures in unit bar
 Npoints/BinSize                         BinSize    0.001          # Same unit as WnWlUnit
 Broadeners                              Default    
 Ratios                                  1.0        
@@ -247,7 +272,7 @@ QNsformat                               %2d     %2d     %2d     %2d     %2d     
 
 # Calculate stick spectra or cross sections #
 LTE/Non-LTE                             LTE                       # 'LTE' or 'Non-LTE'
-Temperature                             300                       # Temperature in unit of K
+Temperatures                            300                       # Temperatures in unit of K
 WnWlUnit                                wn         cm-1           # Wavenumber (wn in unit of cm-1) or wavelength (wl in unit of um or nm)
 Range                                   0          41200          # Same unit as WnWlUnit
 Absorption/Emission                     Absorption                # 'Absorption' or 'Emission'
@@ -258,7 +283,7 @@ QNsFilter(Y/N)                          N          Ka[]  Kc[]  v1[]  v2[1,;,0]  
 
 
 # Calculate cross sections #
-Pressure                                1                         # Pressure in unit bar
+Pressures                               0.1,1                     # Pressures in unit bar
 Npoints/BinSize                         BinSize    0.1            # Same unit as WnWlUnit
 Broadeners                              H2       He  
 Ratios                                  0.75     0.15  
@@ -312,7 +337,7 @@ QNsformat                               %1s    %1s     %5s      %5d   %5d      %
 
 # Calculate stick spectra or cross sections #
 LTE/Non-LTE                             LTE                       # 'LTE' or 'Non-LTE'
-Temperature                             2000                      # Temperature in unit of K
+Temperatures                            300,2000,5000             # Temperatures in unit of K
 WnWlUnit                                wl         nm             # Wavenumber (wn in unit of cm-1) or wavelength (wl in unit of um or nm)
 Range                                   150        1000           # Same unit as WnWlUnit
 Absorption/Emission                     Emission                  # 'Absorption' or 'Emission'
@@ -323,7 +348,7 @@ QNsFilter(Y/N)                          N          State[]  v[]  Lambda[]  Sigma
 
 
 # Calculate cross sections #
-Pressure                                1                         # Pressure in unit bar
+Pressures                               1,10                      # Pressures in unit bar
 Npoints/BinSize                         BinSize    0.1            # Same unit as WnWlUnit
 Broadeners                              air    
 Ratios                                  1.0        
@@ -377,7 +402,7 @@ QNsformat                               %5s     %2s   %3s     %2d     %1s
 
 # Calculate stick spectra or cross sections #
 LTE/Non-LTE                             LTE                      # 'LTE' or 'Non-LTE'
-Temperature                             1000                     # Temperature in unit of K
+Temperatures                            1000:4000:1000           # Temperatures in unit of K
 WnWlUnit                                wn         cm-1          # Wavenumber (wn in unit of cm-1) or wavelength (wl in unit of um or nm)
 Range                                   1000       5000          # Same unit as WnWlUnit
 Absorption/Emission                     Emission                 # 'Absorption' or 'Emission'
@@ -388,7 +413,7 @@ QNsFilter(Y/N)                          N          par[]   e/f[e,e]   v[1,;2,;,0
 
 
 # Calculate cross sections #
-Pressure                                0.1                       # Pressure in unit bar
+Pressures                               0.1                       # Pressures in unit bar
 Npoints/BinSize                         BinSize    0.1            # Same unit as WnWlUnit
 Broadeners                              Air        Self  
 Ratios                                  0.7        0.3   
