@@ -26,8 +26,10 @@
 | [300,3000]         | &#x274C; |                                        |
 | [300, 3000]        | &#x274C; |                                        |
 
-$N_{T_\textrm{vib}}$ and $N_{T_\textrm{rot}}$ and $N_P$ can be different. The total number of result files should be: 
+$N_{T_\textrm{vib}}$ and $N_{T_\textrm{rot}}$ and $N_P$ can be different. The total number of result files should be:
+ 
 $$N_\textrm{Total} = N_{T_\textrm{vib}} \times N_{T_\textrm{vib}} \times N_P$$ 
+
 Here $N_P$ is the number of pressures if required.
 
 ## Two temperature Treanor distribution
