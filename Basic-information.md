@@ -209,11 +209,33 @@ LogFilePath                             /home/jingxin/data/pyexocross/log/Li_NIS
 
 `LogFilePath` is the file path of the log file, the program can record the log output automatically.
 
+```
+└── HITRAN
+           ├── H2O
+           ├── CO2
+           ├── NO
+           │    ├── 14N-16O
+           │    │     ├── NO__14N-16O.par
+           │    │     └── NO__14N-16O.pf / NO__14N-16O.txt
+           │    ├── 15N-16O
+           │    │     ├── NO__15N-16O.par
+           │    │     └── NO__15N-16O.pf / NO__15N-16O.txt
+           │    └── 14N-18O
+           │          ├── NO__14N-18O.par
+           │          └── NO__14N-18O.pf / NO__14N-18O.txt
+           ├── NO_p
+           │    └── 14N-16O_p
+           │          ├── NO_p__14N-16O_p.par
+           │          └── NO_p__14N-16O_p.pf / NO_p__14N-16O_p.txt
+           ├── ...
+           │
+```
+
 *Example*
 
 ```bash
 # File path #
-ReadPath                                /home/jingxin/data/HITRAN/CO2.par
+ReadPath                                /home/jingxin/data/HITRAN/
 SavePath                                /home/jingxin/data/pyexocross/
 LogFilePath                             /home/jingxin/data/pyexocross/log/CO2_HITRAN.log
 ```
