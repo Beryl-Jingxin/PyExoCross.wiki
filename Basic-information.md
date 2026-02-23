@@ -13,7 +13,7 @@ In data source section, please provide:
 
 The name of `Database`, `Molecule`, `Isotopologue`, and `Dataset` are necessary.
 
-The molecule and isotopologue ID `MolIsoID` can be set as `0` or any other integers.
+The molecule and isotopologue ID `SpeciesID` can be set as `0` or any other integers.
 
 *Example*
 
@@ -23,14 +23,14 @@ Database                                ExoMol
 Molecule                                H2O
 Isotopologue                            1H2-16O
 Dataset                                 POKAZATEL
-MolIsoID                                11
+SpeciesID                               11
 ```
 
 **For HITRAN and HITEMP databases**
 
-The `Database` name, `Molecule` name, and the molecule and isotopologue ID `MolIsoID` are necessary.
+The `Database` name, `Molecule` name, and the molecule and isotopologue ID `SpeciesID` are necessary.
 
-The first two digits of `MolIsoID` are molcule ID and the third digit is isotopologue ID and there is no blank between molecule ID and isotopologue ID. `MolIsoID` can be found from [HITRANOnline Isotopologue Metadata](https://hitran.org/docs/iso-meta/).
+The first two digits of `SpeciesID` are molcule ID and the third digit is isotopologue ID and there is no blank between molecule ID and isotopologue ID. `SpeciesID` can be found from [HITRANOnline Isotopologue Metadata](https://hitran.org/docs/iso-meta/).
 
 The name of `Isotopologue` and `Dataset` can be set as 'none' or any other strings.
 
@@ -42,7 +42,7 @@ Database                                HITRAN
 Molecule                                CO2
 Isotopologue                            none
 Dataset                                 none
-MolIsoID                                21
+SpeciesID                               21
 ```
 
 ```bash
@@ -51,7 +51,7 @@ Database                                HITRAN
 Molecule                                C2H2
 Isotopologue                            abcd
 Dataset                                 EfGh
-MolIsoID                                261
+SpeciesID                               261
 ```
 
 ### Atom and ion database
@@ -89,8 +89,6 @@ File path section records the file path for both reading and saving.
 &#x2705; /aaa/bbb/ccc
 
 &#x2705; /aaa/bbb/ccc/
-
-&#x2705; /aaa/bbb/ccc/ddd.par
 
 &#x2705; /aaa/bbb/ccc/ddd.log
 
@@ -201,9 +199,9 @@ LogFilePath                             /home/jingxin/data/pyexocross/log/Li_NIS
 
 `ReadPath` is the file path of input line list `.par` file.
 
-/<font color=Orange>FolderPath</font>/<font color=SkyBlue>xxx</font><font color=Brown>.par</font>
+/<font color=Orange>`ReadPath`</font>/<font color=SkyBlue>`Molecule`</font>/<font color=YellowGreen>`Isotopologue`</font>/<font color=SkyBlue>`Molecule`</font><font color=Brown>__</font><font color=YellowGreen>`Isotopologue`</font><font color=Brown>.par</font>
 
-/<font color=Orange>home/jingxin/data/HITRAN</font>/<font color=SkyBlue>CO2</font><font color=Brown>.par</font></font>
+/<font color=Orange>path/HITRAN</font>/<font color=SkyBlue>NO</font>/<font color=YellowGreen>14N-16O</font>/<font color=SkyBlue>NO</font><font color=Brown>__</font><font color=YellowGreen>14N-16O</font><font color=Brown>.par</font></font>
 
 `SavePath` is the folder path for saving all results obtained by the PyExoCross program.
 
